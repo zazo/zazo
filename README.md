@@ -15,7 +15,7 @@ San Diego · Open to marketing ops, marketing director and NetSuite roles · [an
 ## Results
 
 - More than doubled ROAS, from about 2x to above 4x.
-- Cut ad spend 50% over two years (2024 to 2026) while maintaining online sales.
+- Cut ad spend about 50% from 2024 to 2026 (projected) while holding company sales steady.
 - Helped grow company revenue 35%, 2016 to 2022.
 - Built closed-loop attribution: GA4, GTM and Invoca call tracking tied to NetSuite sales, linking online and phone-assisted sales to ad spend.
 - 11 years of hands-on NetSuite ownership, including testing every release (twice a year).
